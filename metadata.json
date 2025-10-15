@@ -1,0 +1,8 @@
+{
+  "name": "Buzdolabı Şefi",
+  "description": "Buzdolabınızdaki malzemeleri girin, size özel, pratik ve hızlı yemek tarifleri anında cebinize gelsin. Sadece elinizdeki malzemelerle harikalar yaratın!",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
